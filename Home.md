@@ -1,4 +1,3 @@
-Welcome to the mock-case-server wiki!
 # mock-state-server
 该 mock-state-server(简称 mcs) 为有状态的请求提供有状态的mock数据（称为 **mData** ）。
 This mcs(shorthand for mock-case-server) provides stateful mock data.
